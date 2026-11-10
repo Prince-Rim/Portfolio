@@ -184,7 +184,7 @@ const skillsData: TechSkillItem[] = [
     category: 'programming',
     categoryLabel: 'Language',
     iconSrc: csharpIcon,
-    description: 'Enterprise object-oriented engineering, LINQ, and robust backend logic.',
+    description: 'Enterprise object-oriented programming, LINQ, and robust backend logic.',
     badge: 'Enterprise'
   },
   {
@@ -1084,7 +1084,7 @@ export default function App() {
   };
 
   const interests = [
-    'Full-Stack Software Engineering',
+    'Full-Stack Software Developer',
     'Enterprise .NET & Distributed Architectures',
     'Applied Machine Learning & AI-driven programming',
     'Relational Database Modeling & Optimization',
@@ -1454,7 +1454,7 @@ export default function App() {
             <p className={`text-[11px] font-mono uppercase tracking-widest mb-6 ${
               isDark ? 'text-zinc-400' : 'text-slate-500'
             }`}>
-              Software Engineer // 2026
+              Software Developer // 2026
             </p>
 
             {/* Glowing Linear Progress Bar */}
@@ -1850,7 +1850,7 @@ export default function App() {
               }`}
             >
               <p>
-                I am a 4th-year <span className={`font-serif-italic font-normal text-[1.12em] ${isDark ? 'text-indigo-400' : 'text-indigo-600'}`}>Information Technology</span> student at <strong>STI Academic Center Novaliches (2023–Present)</strong> with a strong foundation in software engineering, database management, and responsive design.
+                I am a 4th-year <span className={`font-serif-italic font-normal text-[1.12em] ${isDark ? 'text-indigo-400' : 'text-indigo-600'}`}>Information Technology</span> student at <strong>STI Academic Center Novaliches (2023–Present)</strong> with a strong foundation in software developing, database management, and responsive design.
               </p>
               <p>
                 My work focuses on developing <span className={`font-serif-italic font-normal text-[1.12em] ${isDark ? 'text-indigo-400' : 'text-indigo-600'}`}>full-stack</span> web platforms, <span className={`font-serif-italic font-normal text-[1.12em] ${isDark ? 'text-indigo-400' : 'text-indigo-600'}`}>enterprise .NET</span> backend solutions, and desktop database applications. Recognized as a <span className={`font-serif-italic font-normal text-[1.12em] ${isDark ? 'text-indigo-400' : 'text-indigo-600'}`}>Top 30 Finalist</span> nationwide in the <strong>eGov PH Hackathon 2026</strong> out of 150 teams for developing <em>eScholar</em>.
@@ -1920,7 +1920,7 @@ export default function App() {
                 Technologies & <span className={`font-serif-italic font-normal ${isDark ? 'text-indigo-400' : 'text-indigo-600'}`}>Tools</span>
               </h2>
               <p className={`text-xs sm:text-sm mt-1 max-w-2xl ${isDark ? 'text-zinc-400' : 'text-slate-600'}`}>
-                Languages, frameworks, databases, and enterprise platforms I <span className={`font-serif-italic font-normal text-[1.1em] ${isDark ? 'text-indigo-400' : 'text-indigo-600'}`}>actively engineer</span> with.
+                Languages, frameworks, databases, and enterprise platforms I <span className={`font-serif-italic font-normal text-[1.1em] ${isDark ? 'text-indigo-400' : 'text-indigo-600'}`}>actively developing</span> with.
               </p>
             </div>
 
@@ -3075,7 +3075,7 @@ export default function App() {
               Let's <span className={`font-serif-italic font-normal ${isDark ? 'text-indigo-400' : 'text-indigo-600'}`}>Connect</span> & Collaborate
             </h2>
             <p className={`text-xs sm:text-sm leading-relaxed relative z-10 ${isDark ? 'text-zinc-400' : 'text-slate-700'}`}>
-              Feel free to reach out for software engineering roles, full-stack projects, or hackathon opportunities.
+              Feel free to reach out for software developer roles, full-stack projects, or hackathon opportunities.
             </p>
           </div>
 
