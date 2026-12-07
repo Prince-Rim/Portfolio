@@ -77,6 +77,7 @@ import certCanva from './assets/certificates/cert7.jpg';
 import certEgov from './assets/certificates/certegov.png';
 import certEgovTop30 from './assets/certificates/certegov-top30.png';
 import certEgovAppearance from './assets/certificates/certegov-appearance.png';
+import certAws from './assets/certificates/certAws.png';
 
 // Official Brand SVG Icon Imports
 import jsIcon from './assets/icons/javascript.svg';
@@ -111,6 +112,7 @@ import framerIcon from './assets/icons/framer.svg';
 import laravelIcon from './assets/icons/laravel.svg';
 import postmanIcon from './assets/icons/postman.svg';
 import unityIcon from './assets/icons/unity.svg';
+import awsIcon from './assets/icons/aws.svg';
 
 // Social Icon SVGs
 function GithubIcon({ className = "w-4 h-4" }: { className?: string }) {
@@ -418,7 +420,15 @@ const skillsData: TechSkillItem[] = [
     iconSrc: microsoftIcon,
     description: 'Spreadsheet data analysis in Excel, documentation in Word, and pitch decks.',
     badge: 'Office'
-  }
+    },
+    {
+        name: 'AWS',
+        category: 'tools',
+        categoryLabel: 'Cloud',
+        iconSrc: awsIcon,
+        description: 'Cloud infrastructure fundamentals across EC2, S3, VPC, IAM, and cloud architecture.',
+        badge: 'Certified'
+    }
 ];
 
 // Curated Floating Marquee Rows for Tech Stack Roulette
@@ -465,7 +475,8 @@ const floatingRow3: TechSkillItem[] = [
   { name: 'Unity 3D', iconSrc: unityIcon, category: 'tools', categoryLabel: '3D Engine' },
   { name: 'SAP S/4HANA', iconSrc: sapIcon, category: 'tools', categoryLabel: 'Enterprise ERP' },
   { name: 'Tailwind CSS', iconSrc: tailwindIcon, category: 'frontend', categoryLabel: 'Frontend' },
-  { name: 'React 19', iconSrc: reactIcon, category: 'frontend', categoryLabel: 'Frontend' }
+    { name: 'React 19', iconSrc: reactIcon, category: 'frontend', categoryLabel: 'Frontend' },
+    { name: 'AWS', iconSrc: awsIcon, category: 'tools', categoryLabel: 'Cloud' }
 ];
 
 interface Project {
@@ -1227,7 +1238,14 @@ export default function App() {
           date: 'September 21, 2026'
         }
       ]
-    },
+      }, {
+          title: 'AWS Academy Graduate — Cloud Foundations',
+          issuer: 'Amazon Web Services (AWS Academy)',
+          date: 'December 7, 2026',
+          image: certAws,
+          description: 'Completed the 20-hour AWS Academy Cloud Foundations curriculum covering cloud architecture principles, core AWS services (EC2, S3, VPC, IAM), security, pricing models, and cloud deployment. Verified digital badge via Credly (credly.com/go/iv30uRNM).',
+          category: 'Cloud'
+      },
     {
       title: 'Single Day Masterclass with Python',
       issuer: 'Athena Global Education / UniAthena',
